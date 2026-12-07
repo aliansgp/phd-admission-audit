@@ -90,7 +90,7 @@ $$\text{Weighted Score} = 0.20(\text{Degree/GPA}) + 0.25(\text{Research/Pubs}) +
 
 | Tier | Weighted Score | Funded Chance | Verdict |
 | :--- | :--- | :--- | :--- |
-| **Tier 1** | `65–100` | **20–65%+** | **Prioritize First** — PI-backed or clear GPA/B.Sc. fit. 5–6 Tier 1 apps yield ~85–90% odds of ≥1 funded offer. |
+| **Tier 1** | `65–100` | **20–65%+** | **Prioritize First** — PI-backed or strong GPA/M.Sc./B.Sc. fit. 5–6 Tier 1 apps yield ~85–90% odds of ≥1 funded offer. |
 | **Tier 2** | `55–64` | **15–30%** | **Realistic Target** — strong fit, but missing PI backing or facing a minor GPA/quota hurdle. |
 | **Tier 3** | `45–54` | **5–15%** | **Longshot** — cold PI, tight international quota, or domain/GPA gap. |
 | **Tier 4** | `< 45` or Hard Gate | **< 10%** | **Skip** — blocked by degree/funding gates or <5% lotteries (unless free & fast). |

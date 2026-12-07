@@ -24,9 +24,9 @@ Evaluate an applicant's **true** admission and funding odds for a specific unive
 ### Step 1: Load Applicant Baseline
 Before evaluating any target:
 1. Read the applicant's CV (or track-matched CV if multiple exist), transcript/GPA, research background, and target preferences/todo list.
-2. Extract hard facts **for that specific applicant** (never assume a fixed country, degree level, or grading scale):
-   - Home country/institution grading system & institution tier (e.g., B.Sc. only vs. M.Sc., national/global tier)
-   - Raw GPA + conservative conversion to the target university's **country-specific equivalency table** (do not cherry-pick optimistic scales)
+2. Extract hard facts **for that specific applicant** (never assume a fixed country, degree level, or grading scale — works equally for **B.Sc.-only** and **M.Sc./MRes/MEng** applicants):
+   - Highest degree & full academic track (e.g., **B.Sc. only** vs. **B.Sc. + M.Sc./MRes/MEng**, thesis/research component %, and institution tier)
+   - Raw GPA(s) (both B.Sc. and M.Sc. if applicable) + conservative conversion to the target university's **country-specific equivalency table** (do not cherry-pick optimistic scales)
    - Publications (count, 1st-author vs. co-author, peer-reviewed journal/conference vs. preprint/under-review, exact venue tier)
    - Technical stack & domain overlap with the target lab
    - English test status (met / expired / pending), visa/ATAS/sanctions constraints, and funding requirements (full funding vs. self-funded)
@@ -99,7 +99,7 @@ Assign calibrated probability bands & tiers:
 Do **not** give generic advice like "write a good SoP." Give **specific, ranked interventions** tied to the gaps found:
 - **Research Proposal (RP) Leverage:** Does a strong, technical RP actually move the needle here? If yes, specify *exactly* what it must prove (e.g., propose a concrete methodology extending the PI's recent paper, include preliminary feasibility/baselines).
 - **PI Engagement:** Exact next move based on email/talk state (e.g., send a 1-page technical pitch before formal submission to convert a neutral reply into a 15-min call; if ghosted after `try 3`, switch PI or treat as cold).
-- **Artifact / Credibility Boosters:** Concrete items achievable before deadline (e.g., push under-review manuscript to arXiv/bioRxiv with DOI, publish clean GitHub repo with benchmarks, get a referee to explicitly address GPA/direct-B.Sc. readiness in reference letters).
+- **Artifact / Credibility Boosters:** Concrete items achievable before deadline (e.g., push B.Sc./M.Sc. thesis or under-review manuscript to arXiv/bioRxiv with DOI, publish clean GitHub repo with benchmarks, get referees to explicitly address GPA or research readiness in reference letters).
 - **Drop / Redirect Verdict:** If ROI is poor, explicitly say so and point to a better-fit route/PI.
 
 ---

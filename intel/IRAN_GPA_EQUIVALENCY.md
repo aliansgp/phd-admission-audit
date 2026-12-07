@@ -1,6 +1,8 @@
 # Optional Reference: Iran (0–20 Scale) to UK 2:1 GPA Equalization
 
-UK universities do **not** use a single national conversion for Iranian 0–20 GPAs. Published UK 2:1 thresholds vary from **12–14/20** up to **17/20** depending on the university and whether the degree is from a top-tier public institution.
+UK universities do **not** use a single national conversion for Iranian 0–20 GPAs. Published UK 2:1 thresholds vary from **12–14/20** up to **17/20** depending on the university, degree level (**B.Sc. vs. M.Sc.**), and whether the degree is from a top-tier public institution.
+
+> **For M.Sc. Holders:** Holding an M.Sc. (especially with a ≥25% research thesis and ≥15–16/20 GPA) satisfies M.Sc.-only UK/EU programs (e.g., Manchester, Durham, Bath, Imperial Computing) and directly meets Australia's PhD entry rule without needing an Honours year.
 
 | UK University | Published Iran 2:1 Baseline | Notes |
 | :--- | :--- | :--- |
