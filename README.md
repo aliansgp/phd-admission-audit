@@ -22,7 +22,7 @@ Most AI CV reviews are overly optimistic and ignore the real bottlenecks of inte
 - **Separate Offer vs. Funded Odds** — Scores your chance of getting an **Offer** separately from winning **Full Funding**.
 - **Pre-Admission Lab Peer Benchmarking** — Searches **LinkedIn**, lab pages, and Google Scholar for 3–6 PhD students in the target group and reconstructs their **CV *at the time of admission*** (filtering out papers/awards earned *during* their PhD).
 - **Supervisor Email & Talk Weighting** — Differentiates cold applications and polite boilerplate replies from active PI backing, interviews, and RP invitations.
-- **Universal & Applicant-Agnostic** — Works for any applicant, country, degree level (B.Sc./M.Sc.), and grading scale, with an optional [Iran 0–20 → UK 2:1 Equalization Table](./intel/IRAN_GPA_EQUIVALENCY.md).
+- **Global & Applicant-Agnostic** — Works for **any university worldwide** (US, Canada, UK, Europe, Australia, Asia), any degree level (B.Sc. or M.Sc./MRes), and any grading scale, with an optional [Iran 0–20 → UK 2:1 Equalization Table](./intel/IRAN_GPA_EQUIVALENCY.md).
 - **Search & Store (`intel/`)** — Caches verified university stats, funding caps, and lab-peer benchmarks in Markdown so every audit compounds over time.
 
 ---
@@ -115,7 +115,13 @@ Pre-researched, reusable admission gates and pre-admission peer benchmarks (orga
 | **Australia** | Monash, UNSW, QUT — Direct B.Sc. & MPhil Upgrade Rules | [`AUSTRALIA_DIRECT_BSC_MPHIL.md`](./intel/AUSTRALIA_DIRECT_BSC_MPHIL.md) |
 | **Optional** | Iran (0–20 Scale) → UK 2:1 GPA Equalization Reference | [`IRAN_GPA_EQUIVALENCY.md`](./intel/IRAN_GPA_EQUIVALENCY.md) |
 
-Contributions adding verified university and lab benchmarks to `intel/` are welcome via Pull Request!
+## Contributing Global University & Lab Intel
+
+Anyone can add new universities, programmes, country GPA equalization tables, or pre-admission peer benchmarks to `intel/` and submit a **Pull Request** for maintainer review:
+
+1. Copy [`intel/_TEMPLATE.md`](./intel/_TEMPLATE.md) to `intel/<COUNTRY_UNI_AREA>.md` (e.g., `US_MIT_EECS_AI.md`, `DE_TUM_ROBOTICS.md`).
+2. Follow [`CONTRIBUTING.md`](./CONTRIBUTING.md) (no personal data, verified URLs only, pre-admission peer benchmarks only).
+3. Open a Pull Request — approved PRs are merged into `main` for the whole community.
 
 ## License
 

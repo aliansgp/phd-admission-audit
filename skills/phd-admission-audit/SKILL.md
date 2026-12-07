@@ -56,25 +56,7 @@ Gather and store:
      - **Pre-PhD** awards, competitions, scholarships, and research/industry experience (before admission)
    - Note the supervisor's recent grant funding (e.g., EPSRC, Wellcome, MRC, Horizon, industry) and whether they appear to be actively recruiting.
 
-Save to `intel/<SLUG>.md` using this structure:
-```markdown
-# <University> — <Supervisor / CDT / Department>
-Last Updated: YYYY-MM-DD
-
-## Program & Funding Gates
-- Minimum Degree / GPA: ...
-- Direct BSc Policy: ...
-- International Funding Mechanism & Cap: ...
-- Published Stats (if any): ...
-- Sources: [links]
-
-## Supervisor & Lab Profile
-- PI: ...
-- Active Grants / Recent Focus (2024–2026): ...
-- Admitted PhD Student Benchmarks (Pre-Admission Profiles, 3–6 peers):
-  1. <Name> (PhD start: YYYY) — Pre-PhD Degrees: <BSc/MSc & Uni>, Pre-PhD Papers: <count/tier <= YYYY>, Pre-PhD Awards/Exp: <awards/internships before YYYY>, Source: <LinkedIn/Lab/Scholar link>
-- Sources: [links]
-```
+Save to `intel/<COUNTRY_UNI_AREA>.md` following `intel/_TEMPLATE.md` (if present) so future audits reuse the cached intel. Users can also submit sanitized `intel/` files back to the community repo via Pull Request (`CONTRIBUTING.md`).
 
 ### Step 4: No-Mercy Scoring & Chance Measurement
 Score each of the 5 dimensions from `0–100` and compute the Weighted Score:
